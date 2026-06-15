@@ -101,5 +101,6 @@ new #[Layout('layouts.guest')] class extends Component
                 {{ __('Reset Password') }}
             </x-primary-button>
         </div>
+        <!-- richel anjay mabar -->
     </form>
 </div>
