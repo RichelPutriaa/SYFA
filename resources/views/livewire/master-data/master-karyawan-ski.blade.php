@@ -6,7 +6,7 @@
                 <button type="button" class="btn btn-primary d-flex justify-center align-items-center gap-2"
                     data-bs-toggle="modal" data-bs-target="#modalKaryawan" onclick="openModalCreate()">
                     <i class="fa-solid fa-plus"></i>
-                    Karyawan SKI
+                    Karyawan SKL
                 </button>
             </div>
         </div>
